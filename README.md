@@ -1,21 +1,3 @@
-# 🏆 Challenge Taux de Conversion — Machine Learning (Certification)
-
-Ce projet a été réalisé dans le cadre de ma certification Data Science.  
-Il s’agit d’un challenge de type **Kaggle**, où l’objectif est de prédire si un visiteur d’un site web s’abonnera à une newsletter, en maximisant la **F1-score**.
-
----
-
-## 📂 Structure du projet
-
-- `02-Conversion_rate_challenge_FR_v2.ipynb` → Notebook principal (EDA, preprocessing, modèles, optimisation, soumission)
-- `data_train.csv` → Données d’entraînement (avec la cible)
-- `data_test.csv` → Données de test (sans la cible, utilisée pour soumission)
-- `submission_xxx.csv` → Exemple(s) de fichier(s) de soumission générés
-- `requirements.txt` → Liste des dépendances Python
-- `README.md` → Ce fichier
-
----
-
 ## 🚀 Étapes principales
 
 1. **Exploration & Prétraitement**
